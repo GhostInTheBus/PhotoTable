@@ -2,6 +2,10 @@
 
 A digital light table for photographers, editors, designers, and anyone who wants to work through images spatially.
 
+https://github.com/user-attachments/assets/4a945270-950a-4672-9d73-e1ad5424c45a
+
+[Watch on YouTube](https://youtu.be/rLuiv27E1fE) (1:26)
+
 Drag photos onto an infinite canvas, arrange them into sequences, group related shots, recover missing sources, and export your edit order or whole project backup. It runs in the browser, on your machine. Nothing is uploaded anywhere.
 
 ![PhotoTable screenshot](docs/screenshot.png)
