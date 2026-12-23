@@ -251,3 +251,7 @@ This builds the app, copies `dist/` to `/srv/www/phototable`, and restarts `web-
 ---
 
 Vibe-coded with [Claude Code](https://claude.ai/code).
+
+## Support
+
+If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
